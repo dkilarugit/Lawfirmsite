@@ -1,0 +1,188 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+header {
+  background: #fff;
+  border-bottom: 2px solid #eee;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+  padding: 45px 0 45px 0;    /* Increased padding for more height */
+  min-height: 120px;          /* Ensures minimum height */
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+.logo img {
+  height: 120px;  /* Bigger logo for larger header */
+  margin-right: auto;
+}
+
+.nav-links li a {
+  font-size: 1.3rem;
+  padding-bottom: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logotext {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 2px;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 48px;                    /* Spacious navigation */
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 1.18rem;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+  letter-spacing: 1px;
+  transition: color 0.2s, border-bottom 0.2s;
+  padding-bottom: 6px;
+}
+
+.nav-links li a:hover {
+  color: #0070c0;
+  border-bottom: 2px solid #0070c0;
+}
+
+.banner {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 40px 10px 22px;
+}
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+.banner img {
+  width: 140px;
+  border-radius: 50%;
+  filter: grayscale(100%);
+  border: 3px solid #fff;
+  margin-top: 10px;
+}
+#about, .practice-areas, .attorneys, .contact-section {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 15px;
+}
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+  color: #111;
+}
+.practice-areas .areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.practice-areas .area {
+  flex: 1;
+  min-width: 180px;
+  background: #fff;
+  border: 1px solid #111;
+  border-radius: 7px;
+  padding: 18px;
+  text-align: center;
+}
+.attorneys .profiles {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.attorneys .profile {
+  flex: 1;
+  min-width: 200px;
+  background: #fff;
+  border: 1px solid #111;
+  border-radius: 7px;
+  text-align: center;
+  padding: 16px;
+}
+.attorneys .profile img {
+  width: 80px;
+  border-radius: 50%;
+  border: 2px solid #111;
+  margin-bottom: 10px;
+}
+.contact-section,
+.contact-details {
+  background: #fafafa;
+  border-radius: 7px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+.contact-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+  margin: 0 auto;
+}
+.contact-section input,
+.contact-section textarea {
+  padding: 8px;
+  border: 1px solid #111;
+  border-radius: 5px;
+  background: #fff;
+  color: #111;
+}
+.contact-section button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 10px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+.contact-section button:hover {
+  background: #000;
+}
+.contact-details {
+  text-align: center;
+  margin-top: 26px;
+  color: #333;
+}
+.contact-details a {
+  color: #111;
+  text-decoration: none;
+}
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 1rem;
+  margin-top: 28px;
+}
+@media (max-width: 768px) {
+  header, .banner, #about, .practice-areas, .attorneys, .contact-section, footer {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+  .practice-areas .areas, .attorneys .profiles {
+    flex-direction: column;
+  }
+}
